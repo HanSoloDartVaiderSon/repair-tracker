@@ -1,7 +1,7 @@
 # Документация API — Учёт заявок на ремонт бытовой техники
 
 **Модуль 4/5:** Разработка API.
-**Бекенд:** Python 3.15 + FastAPI + Uvicorn + PyMySQL.
+**Бекенд:** Python 3.12 + FastAPI + Uvicorn + PyMySQL.
 **БД:** MySQL 8.4 (база `repair_tracker`).
 **Базовый URL:** `http://localhost:8000`
 

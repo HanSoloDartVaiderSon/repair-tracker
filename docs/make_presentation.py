@@ -76,7 +76,7 @@ def main():
     ])
     add_slide(prs, "Стек", [
         ("База данных:", "MySQL 8.4 + MySQL Workbench (дамп/импорт/экспорт)."),
-        ("Бекенд:", "Python 3.15 + FastAPI + Uvicorn + PyMySQL."),
+        ("Бекенд:", "Python 3.12 + FastAPI + Uvicorn + PyMySQL."),
         ("Фронтенд:", "чистый HTML + CSS + JavaScript (Fetch API)."),
         ("Тестирование:", "Postman — коллекция запросов с автопроверками."),
         ("Диаграммы:", "Graphviz (ER), PDF через ReportLab."),
